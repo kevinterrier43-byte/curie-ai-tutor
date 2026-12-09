@@ -1,10 +1,10 @@
-# Personal AI Educator
+# Curie: a personal AI tutor
 
-A personal AI tutor I designed for how I actually learn. I type a topic, it teaches me step by step while I take handwritten notes, and when the course is done it generates a one-page cheat sheet that I print and keep for quick reference.
+Curie is a personal AI tutor I designed for how I actually learn. I type a topic, it teaches me step by step while I take handwritten notes, and when the course is done it generates a one-page cheat sheet that I print and keep for quick reference.
 
 > **What this repo is:** the design of a configured AI assistant (instructions, lesson format, grounding sources, and lessons learned), not a standalone coded application. It runs as a ChatGPT Project grounded in a Google Drive folder I maintain.
 
-**Status:** In active use since 11/2026 · **Author:** [Kevin Terrier](https://www.linkedin.com/in/kevin-terrier)
+**Status:** In active use since 11/2026 · Part of my [personal AI assistants](#my-personal-ai-assistants) · **Author:** [Kevin Terrier](https://www.linkedin.com/in/kevin-terrier)
 
 ![My handwritten study notes (left) and the cheat sheet the educator generated from the course (right)](assets/notes-to-cheat-sheet.jpg)
 
@@ -101,15 +101,20 @@ assets/                                 ← images used in this README
 
 **ChatGPT Projects** (instructions, project sources, image and PDF generation) · **Google Drive** (grounding sources, synced to the project) · **Pen and paper** (my notes during lessons, the part I don't automate)
 
-## Related project
-
-[AI Cheat Sheet Generator](https://github.com/kevinterrier43-byte/ai-cheat-sheet-generator) is a coded take on the cheat-sheet step: a Python tool that turns a topic into a printable PDF using structured LLM output and validation.
-
 ## What I'd do next
 
 - **Track progress as data.** Save structured outcomes per topic (current lesson, knowledge gaps, next action) instead of relying on chat history, so the educator can resume and review without repeating itself.
 - **Spaced review.** Use that tracker to schedule short review sessions on topics I've finished.
-- **Make the cheat-sheet layout repeatable.** Generated pages still vary run to run; a fixed template or the coded generator would make them consistent.
+- **Make the cheat-sheet layout repeatable.** Generated pages still vary run to run; a fixed template would make them consistent.
+- **Feedback loop (in progress).** A way to rate lessons and cheat sheets as good or bad, so the instructions improve from real feedback.
+
+## My personal AI assistants
+
+Curie is one of three assistants I run, each built around the same ideas: grounding in my own data, clear source-of-truth rules, and me making the final call.
+
+- **[Theo](https://github.com/kevinterrier43-byte/theo-career-agent):** career coach for my job search (Claude)
+- **Curie:** personal tutor (this repo, ChatGPT)
+- **[Serena](https://github.com/kevinterrier43-byte/serena-ai-stylist):** personal stylist (ChatGPT)
 
 ---
 

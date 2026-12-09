@@ -6,7 +6,7 @@ Short notes on why the educator is built the way it is.
 
 A ChatGPT Project gave me what I needed without building anything: persistent instructions, project sources synced from Google Drive, and image and PDF generation for the cheat sheets. That let me focus on the teaching design rather than infrastructure.
 
-**Tradeoff:** the logic lives in natural-language instructions, so it's less predictable and less testable than code. Generated cheat sheets in particular vary from run to run. A coded version of that step is in [AI Cheat Sheet Generator](https://github.com/kevinterrier43-byte/ai-cheat-sheet-generator).
+**Tradeoff:** the logic lives in natural-language instructions, so it's less predictable and less testable than code. Generated cheat sheets in particular vary from run to run. I've also built a coded version of that step as a separate Python tool.
 
 ## 2. One fixed lesson format
 
