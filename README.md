@@ -2,7 +2,7 @@
 
 Curie is a personal AI tutor I designed for how I actually learn. I type a topic, it teaches me step by step while I take handwritten notes, and when the course is done it generates a one-page cheat sheet that I print and keep for quick reference.
 
-> **What this repo is:** the design of a configured AI assistant (instructions, lesson format, grounding sources, and lessons learned), not a standalone coded application. It runs as a ChatGPT Project grounded in a Google Drive folder I maintain.
+> **What this repo is:** the design of a configured AI assistant (how it's set up, the lesson format, grounding sources, and lessons learned), not a standalone coded application. It runs as a ChatGPT Project grounded in a Google Drive folder I maintain.
 
 **Status:** In active use since 11/2026 · Part of my [personal AI assistants](#my-personal-ai-assistants) · **Author:** [Kevin Terrier](https://www.linkedin.com/in/kevin-terrier)
 
@@ -45,7 +45,7 @@ I wanted a tutor that would:
 
 ### Lesson format
 
-Every lesson uses the same structure, defined in [`instructions/lesson-format.md`](instructions/lesson-format.md):
+Every lesson uses the same structure:
 
 1. **Foundations:** what is it, and why does it matter?
 2. **Conceptual understanding:** how it works, with analogies and visuals.
@@ -87,15 +87,13 @@ The AI Projects cheat sheet, generated at the end of a course on how to set up A
 
 ```
 README.md                               ← you are here
-instructions/educator-instructions.md   ← the project instructions the educator runs on
-instructions/lesson-format.md           ← course roadmap + six-step lesson structure
 design-decisions.md                     ← why it's built this way
 lessons-learned.md                      ← what worked, what didn't, what changed
 examples/                               ← finished cheat sheets and a sample notes page
 assets/                                 ← images used in this README
 ```
 
-**Full version available on request.** My personal learning-assessment results, complete study notes, and working files are kept in a private repository. I'm happy to walk through them in an interview. Reach me on [LinkedIn](https://www.linkedin.com/in/kevin-terrier).
+**Full version available on request.** The exact project instructions, my personal learning-assessment results, complete study notes, and working files are kept in a private repository. I'm happy to walk through them in an interview. Reach me on [LinkedIn](https://www.linkedin.com/in/kevin-terrier).
 
 ## Tools
 
