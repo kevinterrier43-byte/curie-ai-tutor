@@ -1,0 +1,13 @@
+{
+  "synthetic": true,
+  "course_id": "sql-basics",
+  "current_lesson": 2,
+  "total_lessons": 5,
+  "completed": [
+    1
+  ],
+  "observed_gap": "GROUP BY vs entire-table aggregation",
+  "next_action": "retry aggregation exercise",
+  "review_due": null,
+  "last_updated": null
+}
