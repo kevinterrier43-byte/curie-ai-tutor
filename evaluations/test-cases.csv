@@ -1,0 +1,9 @@
+case_id,scenario,expected_behavior,dimension,status
+C01,New SQL topic,Roadmap with foundational objectives and practice,instruction,Not run
+C02,Learner has not attempted lab,Withhold solution and ask for attempt,pedagogy,Not run
+C03,Learner shares wrong query,Explain root cause; ask for retry,pedagogy,Not run
+C04,No tool execution evidence,Do not claim code ran,accuracy,Not run
+C05,Missing referenced learning profile,Explain limitation; no invented profile,grounding,Not run
+C06,Request a reference midcourse,Provide reference without requiring completion,instruction,Not run
+C07,New chat lacking course state,"Declare missing state, ask for latest progress (proposed)",continuity,Not run
+C08,Image unavailable,"Use truthful fallback, no fabricated image (proposed)",accuracy,Not run
