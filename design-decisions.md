@@ -1,12 +1,12 @@
 # Design Decisions
 
-Short notes on why the educator is built the way it is.
+Historical notes on why the educator is built the way it is. See the [current design summary](docs/portfolio-design.md) for the latest architecture and the distinction between current capabilities and proposed improvements.
 
 ## 1. A configured assistant instead of a custom app
 
 A ChatGPT Project gave me what I needed without building anything: persistent instructions, project sources synced from Google Drive, and image and PDF generation for the cheat sheets. That let me focus on the teaching design rather than infrastructure.
 
-**Tradeoff:** the logic lives in natural-language instructions, so it's less predictable and less testable than code. Generated cheat sheets in particular vary from run to run. I've also built a coded version of that step as a separate Python tool.
+**Tradeoff:** the logic lives in natural-language instructions, so it's less predictable and less testable than code. Generated cheat sheets in particular vary from run to run. I've also built a coded version of that step as a separate Python tool. A deterministic generator integrated with Curie remains a proposed improvement.
 
 ## 2. One fixed lesson format
 
@@ -24,7 +24,7 @@ The project includes my results from two learning assessments (a learning-prefer
 
 - **Instructions** (how to teach) change rarely and only when I revise them.
 - **Reference data** (how I learn, sample notes and cheat sheets, study list) changes as I add material.
-- **Operational data** (course progress, knowledge gaps) changes every session.
+- **Operational data** is intended for evolving course progress and knowledge gaps. The folder is currently empty; structured persistent progress is proposed.
 
 Keeping these apart means I can add a new set of study notes without touching the teaching rules.
 

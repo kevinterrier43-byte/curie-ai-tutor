@@ -1,8 +1,12 @@
 # Example outputs
 
+[Illustrative SQL course and worked lesson](synthetic-sql-lesson.md) — synthetic planning, hands-on practice, feedback and reference-generation workflow.
+
+[Real artifact case study](real-learning-artifacts.md) — what the existing images do and do not establish.
+
 Cheat sheets the educator generated at the end of a course. I print each one and keep it with my notes.
 
-## AI Projects (1 page)
+## AI Projects (A4 reference)
 
 ![AI Projects cheat sheet](../assets/ai-projects-cheat-sheet.jpg)
 
