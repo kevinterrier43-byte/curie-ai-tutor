@@ -15,6 +15,8 @@ A generic AI can explain a concept, but it does not necessarily know how I learn
 
 ## See it in action
 
+[Real lesson: Applied AI Engineering](examples/real-lesson-applied-ai-engineering.md) — six screenshots from Lesson 6 on information retrieval, RAG and AI memory, including interactive visualizations, a hands-on Python lab and a knowledge check.
+
 [Illustrative SQL course and worked lesson](examples/synthetic-sql-lesson.md) — from a topic request to a course roadmap, hands-on lab, feedback and a concise reference, using fictional data.
 
 ### Real learning artifacts
@@ -34,6 +36,7 @@ A generic AI can explain a concept, but it does not necessarily know how I learn
 | Curriculum and lesson design | Plan a topic from fundamentals, with ordered lessons, estimated durations and milestones |
 | Contextual personalization | Consult relevant learning references and adapt to the learner's demonstrated understanding |
 | Hands-on technical instruction | Provide isolated setup guidance, realistic starter materials, labs and verification checkpoints |
+| Interactive learning | Use platform-rendered visualizations, interactive demonstrations and knowledge checks where supported |
 | Active learning and feedback | Ask the learner to attempt work and share evidence; teach reasoning and debugging rather than just provide answers |
 | Guided projects | Build toward a practical end project through lesson milestones where appropriate |
 | Knowledge artifacts | Produce a concise, visually organized A4 reference at course completion or on request |
@@ -83,7 +86,7 @@ Curie uses a topic as its entry point and plans a foundations-first course, then
 | State awareness | Maintain continuity within the available course context without assuming cross-chat memory |
 | Source authority | Treat instruction files as teaching guidance and learning assessments as hypotheses |
 
-**Example:** [Course planning](examples/synthetic-sql-lesson.md#1-course-roadmap).
+**Examples:** [Course planning](examples/synthetic-sql-lesson.md#1-course-roadmap) · [Real lesson roadmap](examples/real-lesson-applied-ai-engineering.md#1-lesson-structure-and-progress).
 
 ### Architecture concept 02: Evidence-based hands-on learning
 
@@ -110,7 +113,7 @@ For technical topics, curated materials, expected outputs and learner evidence m
 | Capability awareness | Never assume a command ran or claim an artifact was generated without evidence |
 | Safety by design | Flag risky commands and version-sensitive setup before proceeding |
 
-**Example:** [Hands-on lab](examples/synthetic-sql-lesson.md#2-hands-on-lab) and [feedback loop](examples/synthetic-sql-lesson.md#3-learner-attempt-and-feedback).
+**Examples:** [Hands-on lab](examples/synthetic-sql-lesson.md#2-hands-on-lab) · [Feedback loop](examples/synthetic-sql-lesson.md#3-learner-attempt-and-feedback) · [Real interactive lab](examples/real-lesson-applied-ai-engineering.md#3-hands-on-lab-and-live-demonstration).
 
 ### Architecture concept 03: Knowledge artifact synthesis
 
@@ -134,7 +137,7 @@ Curie separates in-depth instruction from the compact reference used after learn
 | Reusability | Durable references support later recall and practical application |
 | Human review | Learner reviews generated references; layout and completeness may require refinement |
 
-**Example:** [Synthetic reference excerpt](examples/synthetic-sql-lesson.md#4-compact-reference) and [real learning artifacts](examples/real-learning-artifacts.md).
+**Examples:** [Synthetic reference excerpt](examples/synthetic-sql-lesson.md#4-compact-reference) · [Real lesson study notes](examples/real-lesson-applied-ai-engineering.md#5-study-notes-and-retention) · [Real learning artifacts](examples/real-learning-artifacts.md).
 
 ## Engineering decisions
 
