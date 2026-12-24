@@ -147,6 +147,14 @@ Curie separates in-depth instruction from the compact reference used after learn
 - **Artifact design:** optimize the learning session for understanding and the final reference for retrieval and practical use.
 - **Truthful execution:** ground current facts and report capability or source limitations instead of fabricating evidence.
 
+### Assistant identity and interaction design
+
+Giving Curie a name was an intentional human-centered design decision, shared across my Personal AI Assistants:
+
+- **Human-centered experience:** as Curie became more context-aware and personalized, I wanted it to feel like interacting with a knowledgeable tutor who understands me, rather than operating a piece of software.
+- **Voice interaction:** a recognizable name makes it natural to address or refer to the assistant during spoken conversations.
+- **Product identity:** a distinct, memorable identity helps establish a coherent experience and a foundation for evolving the assistant into a product others could use.
+
 ## Evidence and iteration
 
 Curie grew from structured topic lessons and printable references in November 2026 into more detailed technical setup, labs, guided projects and debugging workflows in December. The repository includes real study artifacts and historical [design decisions](design-decisions.md) and [lessons learned](lessons-learned.md). These document practical experience, not a measured improvement in retention or learning speed.
