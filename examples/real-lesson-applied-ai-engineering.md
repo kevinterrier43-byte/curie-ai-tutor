@@ -21,7 +21,7 @@ An interactive visualization teaches document chunking by letting the learner ex
 
 Curie moves from theory to an implementation exercise using fictional professional records. It introduces a simple keyword-retrieval baseline and illustrates its behavior before extending the exercise to semantic retrieval.
 
-![Actual Curie lesson: excerpt of the Python practice lab and synthetic data disclaimer](../assets/applied-ai-lesson/03-hands-on-lab-code.jpg)
+![Actual Curie lesson: complete architecture diagram for the hands-on retrieval lab](../assets/applied-ai-lesson/03-hands-on-lab-architecture.jpg)
 
 The live keyword-retrieval demonstration shows how queries and a Top-K setting affect matching records. All candidate records shown here are fictional practice data, not claims about my experience.
 
@@ -31,13 +31,15 @@ The live keyword-retrieval demonstration shows how queries and a Top-K setting a
 
 The lesson offers a knowledge check to test conceptual understanding. It also asks the learner to design a retrieval architecture for a hypothetical organization, including document permissions, changing information and missing evidence.
 
-![Actual Curie lesson: excerpt of the interactive knowledge check](../assets/applied-ai-lesson/05-knowledge-check.jpg)
+![Actual Curie lesson: three complete questions from the interactive knowledge check](../assets/applied-ai-lesson/05-knowledge-check.jpg)
+
+![Actual Curie lesson: complete applied architecture design exercise](../assets/applied-ai-lesson/06-applied-design-exercise.jpg)
 
 ## 5. Study notes and retention
 
 The applied design exercise leads into a compact study reference, with essential definitions and takeaways intended for later recall and practice.
 
-![Actual Curie lesson: applied architecture exercise and excerpt of the study notes](../assets/applied-ai-lesson/06-application-and-study-notes.jpg)
+![Actual Curie lesson: complete core-definitions table from the study notes](../assets/applied-ai-lesson/07-study-notes.jpg)
 
 ## What this demonstrates
 
@@ -46,7 +48,7 @@ The applied design exercise leads into a compact study reference, with essential
 | Progressive curriculum | Lesson progress, individual topics and time estimates |
 | Context-aware learning | Concepts taught in the context of an ongoing practical project |
 | Interactive teaching | Visual demonstrations of chunking and keyword retrieval |
-| Learning by doing | Starter code and a concrete implementation exercise |
+| Learning by doing | Practical architecture, interactive demonstration and concrete design exercise |
 | Active recall and application | Knowledge questions and an independent architecture design task |
 | Knowledge artifact synthesis | Compact study notes for future review |
 

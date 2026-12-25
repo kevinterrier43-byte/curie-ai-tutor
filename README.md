@@ -15,7 +15,7 @@ A generic AI can explain a concept, but it does not necessarily know how I learn
 
 ## See it in action
 
-[Real lesson: Applied AI Engineering](examples/real-lesson-applied-ai-engineering.md) — six screenshots from Lesson 6 on information retrieval, RAG and AI memory, including interactive visualizations, a hands-on Python lab and a knowledge check.
+[Real lesson: Applied AI Engineering](examples/real-lesson-applied-ai-engineering.md) — seven screenshots from Lesson 6 on information retrieval, RAG and AI memory, including interactive visualizations, a hands-on Python lab and a knowledge check.
 
 [Illustrative SQL course and worked lesson](examples/synthetic-sql-lesson.md) — from a topic request to a course roadmap, hands-on lab, feedback and a concise reference, using fictional data.
 
